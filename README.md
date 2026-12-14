@@ -81,6 +81,8 @@ Check **Ckau Book Custom Systems - [Batocera](https://github.com/g-spawnPL/ckau-
   - [Art Book](https://github.com/anthonycaccese/es-theme-art-book) by [@anthonycaccese](https://github.com/anthonycaccese)
   - Assets from [Colorful](https://forums.launchbox-app.com/topic/51590-colorful-bigbox-theme) by [Viking](https://forums.launchbox-app.com/profile/70421-viking)
   - Elements from “Alekfull Bello v2” by [@fagnerpc](https://github.com/fagnerpc)
+- Third-party assets:
+  - The Nintendo Switch 2 system art (`_inc/arts/switch2.png`) and video (`_inc/videos/switch2.mp4`) are built from photos and footage by [PantheraLeo1359531](https://commons.wikimedia.org/wiki/User:PantheraLeo1359531) on Wikimedia Commons, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). They were cropped, composited and recoloured. Sources: [dock](https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4489_RAW-Export.png), [tabletop mode](https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_%E2%80%93_Tischmodus_20250606.png), [Joy-Con 2 grip and dock](https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2-Spieleequipment_20250605.png), [turntable video](https://commons.wikimedia.org/wiki/File:Rotierende_Nintendo_Switch_2_20250606_C1415FIX.webm).
 
 ---
 

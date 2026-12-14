@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<image name="sysbg-video">
+			<pos>0.5 0.42</pos>
+			<size>0.414 0.415</size>
+			<size if="${screen.ratio} == '16/10'">0.459 0.415</size>
+			<size if="${screen.ratio} == '4/3'">0.55 0.415</size>
+			<size if="${screen.ratio} == '21/9'">0.316 0.415</size>
+		</image>
+		<video name="videobox">
+			<pos>0.5 0.42</pos>
+			<maxSize>0.414</maxSize>
+			<maxSize if="${screen.ratio} == '16/10'">0.459</maxSize>
+			<maxSize if="${screen.ratio} == '4/3'">0.55</maxSize>
+		</video>
+		<text name="TextDate">
+			<text>2025</text>
+		</text>
+		<text name="TextManufacturer">
+			<text>Nintendo</text>
+		</text>
+		<text name="TextName">
+			<text>Switch 2</text>
+		</text>
+		<text name="TextDesc">
+			<text>The Nintendo Switch 2 is a hybrid video game console developed by Nintendo and released worldwide on June 5, 2025. The successor to the Nintendo Switch, it keeps the same idea of a console that can be played on a television, in tabletop mode or as a handheld. It has a larger 7.9-inch 1080p screen with HDR support and a refresh rate of up to 120 Hz, and when docked it can output games at up to 4K resolution.
+
+The console is powered by a custom Nvidia processor and has 256 GB of internal storage, expandable with microSD Express cards. Its Joy-Con 2 controllers attach magnetically and can be used like a computer mouse, while the new C button opens GameChat for voice and video chat with friends. Most Nintendo Switch games are compatible, and some have received enhanced Nintendo Switch 2 Edition releases. The console sold more than 3.5 million units in its first four days, making it the fastest-selling Nintendo hardware ever.</text>
+			<text lang="ru">Nintendo Switch 2 — гибридная игровая консоль, разработанная японской компанией Nintendo и выпущенная во всём мире 5 июня 2025 года. Преемница Nintendo Switch сохраняет её главную идею: в консоль можно играть на телевизоре, в настольном режиме или как в портативную систему. Она получила увеличенный 7,9-дюймовый экран с разрешением 1080p, поддержкой HDR и частотой обновления до 120 Гц, а в док-станции может выводить изображение в разрешении до 4K.
+
+Консоль работает на специализированном процессоре Nvidia и оснащена 256 ГБ встроенной памяти, которую можно расширить картами microSD Express. Контроллеры Joy-Con 2 крепятся к консоли магнитами и могут использоваться как компьютерная мышь, а новая кнопка C открывает GameChat — голосовой и видеочат с друзьями. Консоль совместима с большинством игр для Nintendo Switch, а некоторые из них получили улучшенные издания Nintendo Switch 2 Edition. За первые четыре дня было продано более 3,5 миллиона консолей — это самый быстрый старт продаж в истории Nintendo.</text>
+			<text lang="pl">Nintendo Switch 2 – hybrydowa konsola gier wideo firmy Nintendo, wydana na całym świecie 5 czerwca 2025 roku. Jest następcą Nintendo Switch i zachowuje jej główną ideę: na konsoli można grać na telewizorze, w trybie stołowym lub jak na konsoli przenośnej. Otrzymała większy, 7,9-calowy ekran o rozdzielczości 1080p z obsługą HDR i odświeżaniem do 120 Hz, a po podłączeniu do stacji dokującej może wyświetlać obraz w rozdzielczości do 4K.
+
+Konsola działa na specjalnie zaprojektowanym procesorze Nvidia i ma 256 GB pamięci wewnętrznej, którą można rozszerzyć kartami microSD Express. Kontrolery Joy-Con 2 mocuje się do konsoli magnetycznie i mogą działać jak komputerowa mysz, a nowy przycisk C uruchamia GameChat – czat głosowy i wideo ze znajomymi. Konsola jest zgodna z większością gier na Nintendo Switch, a część z nich otrzymała ulepszone wydania Nintendo Switch 2 Edition. W ciągu pierwszych czterech dni sprzedano ponad 3,5 miliona egzemplarzy, co czyni ją najszybciej sprzedającym się sprzętem w historii Nintendo.</text>
+			<text lang="it">Nintendo Switch 2 è una console per videogiochi ibrida sviluppata da Nintendo e pubblicata in tutto il mondo il 5 giugno 2025. Erede di Nintendo Switch, ne mantiene l'idea di fondo: si può giocare sul televisore, in modalità da tavolo o come console portatile. Dispone di uno schermo più grande da 7,9 pollici a 1080p con supporto HDR e frequenza di aggiornamento fino a 120 Hz, e quando è collegata alla base può riprodurre i giochi in risoluzione fino a 4K.
+
+La console è basata su un processore Nvidia personalizzato e offre 256 GB di memoria interna, espandibile con schede microSD Express. I controller Joy-Con 2 si agganciano magneticamente e possono essere usati come un mouse, mentre il nuovo pulsante C apre GameChat per chattare con gli amici in voce e in video. La maggior parte dei giochi per Nintendo Switch è compatibile e alcuni hanno ricevuto versioni migliorate Nintendo Switch 2 Edition. Nei primi quattro giorni la console ha venduto oltre 3,5 milioni di unità, diventando l'hardware Nintendo venduto più rapidamente di sempre.</text>
+			<text lang="fr">La Nintendo Switch 2 est une console de jeux vidéo hybride développée par Nintendo et sortie mondialement le 5 juin 2025. Successeur de la Nintendo Switch, elle en reprend le principe : on peut y jouer sur un téléviseur, en mode sur table ou en mode portable. Elle dispose d'un écran plus grand de 7,9 pouces en 1080p, compatible HDR et jusqu'à 120 Hz, et peut afficher les jeux jusqu'en 4K lorsqu'elle est placée sur sa station d'accueil.
+
+La console repose sur un processeur Nvidia personnalisé et offre 256 Go de stockage interne, extensible avec des cartes microSD Express. Ses manettes Joy-Con 2 se fixent par aimants et peuvent servir de souris, tandis que le nouveau bouton C lance GameChat pour discuter en vocal et en vidéo avec ses amis. La plupart des jeux Nintendo Switch sont compatibles, et certains bénéficient d'éditions améliorées Nintendo Switch 2 Edition. La console s'est vendue à plus de 3,5 millions d'exemplaires en quatre jours, ce qui en fait le matériel Nintendo le plus rapidement vendu de l'histoire.</text>
+			<text lang="es">Nintendo Switch 2 es una videoconsola híbrida desarrollada por Nintendo y lanzada en todo el mundo el 5 de junio de 2025. Sucesora de Nintendo Switch, mantiene su idea principal: se puede jugar en el televisor, en modo sobremesa o como consola portátil. Cuenta con una pantalla más grande de 7,9 pulgadas a 1080p, compatible con HDR y con una frecuencia de hasta 120 Hz, y conectada a la base puede mostrar los juegos con una resolución de hasta 4K.
+
+La consola utiliza un procesador Nvidia personalizado y ofrece 256 GB de almacenamiento interno, ampliable con tarjetas microSD Express. Los mandos Joy-Con 2 se acoplan mediante imanes y pueden usarse como un ratón, mientras que el nuevo botón C abre GameChat para chatear por voz y vídeo con los amigos. La mayoría de los juegos de Nintendo Switch son compatibles y algunos han recibido ediciones mejoradas Nintendo Switch 2 Edition. En sus primeros cuatro días vendió más de 3,5 millones de unidades, lo que la convirtió en el hardware de Nintendo que más rápido se ha vendido.</text>
+			<text lang="pt">O Nintendo Switch 2 é um console híbrido de videogame desenvolvido pela Nintendo e lançado mundialmente em 5 de junho de 2025. Sucessor do Nintendo Switch, ele mantém a mesma ideia principal: é possível jogar na televisão, no modo de mesa ou como portátil. Possui uma tela maior de 7,9 polegadas em 1080p, com suporte a HDR e taxa de atualização de até 120 Hz, e, conectado à base, pode exibir os jogos em resolução de até 4K.
+
+O console usa um processador Nvidia personalizado e tem 256 GB de armazenamento interno, expansível com cartões microSD Express. Os controles Joy-Con 2 se encaixam por ímãs e podem ser usados como mouse, enquanto o novo botão C abre o GameChat para conversar por voz e vídeo com os amigos. A maioria dos jogos de Nintendo Switch é compatível, e alguns receberam edições aprimoradas Nintendo Switch 2 Edition. O console vendeu mais de 3,5 milhões de unidades nos primeiros quatro dias, tornando-se o hardware da Nintendo vendido mais rapidamente na história.</text>
+			<text lang="de">Die Nintendo Switch 2 ist eine hybride Videospielkonsole, die von Nintendo entwickelt und am 5. Juni 2025 weltweit veröffentlicht wurde. Als Nachfolgerin der Nintendo Switch behält sie deren Grundidee bei: Man kann am Fernseher, im Tischmodus oder im Handheld-Modus spielen. Sie besitzt einen größeren 7,9-Zoll-Bildschirm mit 1080p, HDR-Unterstützung und bis zu 120 Hz und kann Spiele in der Docking-Station in bis zu 4K-Auflösung ausgeben.
+
+Angetrieben wird die Konsole von einem speziell angepassten Nvidia-Prozessor, und sie verfügt über 256 GB internen Speicher, der mit microSD-Express-Karten erweitert werden kann. Die Joy-Con 2-Controller werden magnetisch angebracht und lassen sich wie eine Computermaus verwenden, während die neue C-Taste GameChat für Sprach- und Videochats mit Freunden öffnet. Die meisten Nintendo Switch-Spiele sind kompatibel, einige erhielten verbesserte Nintendo Switch 2 Edition-Fassungen. In den ersten vier Tagen wurden über 3,5 Millionen Konsolen verkauft – damit ist sie die sich am schnellsten verkaufende Nintendo-Hardware aller Zeiten.</text>
+		</text>
+	</view>
+</theme>
