@@ -10,7 +10,7 @@ Upstream is `CkauNui/ckau-book`. The README sends users to the `master` zip (or 
 
 ## Commands
 
-There is no build, lint or test tooling. The only real test is ES loading the theme from its `themes/ckau-book` folder.
+There is no build, lint or test tooling. The only real test is ES loading the theme from its folder under `themes/`. On Batocera, see "Running on Batocera" below for the paths, the ES log and how to restart ES.
 
 The one automated check available is XML well-formedness. It runs as-is in PowerShell and Git Bash. Keep it inline, because `*.py` is gitignored:
 
@@ -119,6 +119,51 @@ Art, logos and videos are binary assets that can't be generated here. Write the 
 3. Add the `displayName` variable to the default block and each language block in `translations.xml`.
 4. Add `<Name>` to each `appliesTo` list whose option should apply to it. The lists differ on purpose: `scrollSpeed` omits `basic` and `grid`, and `boxsource` omits `basic`.
 5. Check `_inc/systemcolors/dynamic.xml` and `_inc/elements/videoLoop.xml`, which also list customViews by name.
+
+## Running on Batocera
+
+Themes live in `/userdata/themes/<folder>`, and the folder name is the theme's name in Main menu → User interface settings → Theme set. Nothing in the XML hard-codes the folder name, and the addons path (`../ckau-book-addons`) works from any folder in `/userdata/themes/`. Keep this fork in its own folder, such as `ckau-book-switch2`, because Batocera's theme downloader manages `/userdata/themes/ckau-book` and can overwrite local changes there.
+
+To install or refresh the fork's `switch2` branch, which unpacks to `ckau-book-switch2`:
+
+```
+curl -L https://github.com/KarlGorgoglione/ckau-book/archive/refs/heads/switch2.tar.gz | tar -xz -C /userdata/themes
+```
+
+- **Log:** ES writes `/userdata/system/configs/emulationstation/es_log.txt`, and the previous run's log is `es_log.0.txt`. Theme load errors such as bad XML or a missing include show up there.
+- **Restart ES from a shell:** `batocera-es-swissknife --restart` kills ES, and Batocera starts it again.
+- **Theme choice:** selecting the theme folder under Theme set is done in the ES menu, so ask the user to do it.
+
+### The `switch2` system
+
+Batocera defines no `switch2` system. As of December 2026 it ships no Switch or Switch 2 emulator either, so the theme's `switch2` entry only appears once a system is declared by hand. It then displays, but games do not launch.
+
+1. Write `/userdata/system/configs/emulationstation/es_systems_switch2.cfg`:
+
+   ```xml
+   <?xml version="1.0"?>
+   <systemList>
+     <system>
+       <fullname>Nintendo Switch 2</fullname>
+       <name>switch2</name>
+       <manufacturer>Nintendo</manufacturer>
+       <release>2025</release>
+       <hardware>console</hardware>
+       <path>/userdata/roms/switch2</path>
+       <extension>.xci .nsp</extension>
+       <command>batocera-launch %CONTROLLERSCONFIG% -system %SYSTEM% -rom %ROM% -gameinfoxml %GAMEINFOXML% -systemname %SYSTEMNAME%</command>
+       <platform>switch</platform>
+       <theme>switch2</theme>
+     </system>
+   </systemList>
+   ```
+
+   Match `<command>` to the installed release by copying it from an existing system: `grep -m1 '<command>' /usr/share/emulationstation/es_systems.cfg`. Current releases use `batocera-launch …` as above, and older ones use `emulatorlauncher …`. `<theme>switch2</theme>` is what selects `_inc/layouts/switch2.xml` and the other `switch2` assets. `<platform>` is only used for scraping, and ES has no Switch 2 platform, so it is `switch`.
+2. Run `mkdir -p /userdata/roms/switch2` and put at least one `.xci` or `.nsp` file in it. ES hides systems with no games.
+3. Restart ES, and have the user select the theme folder under Theme set if it is not already selected.
+4. Check that Nintendo Switch 2 appears in the system view with the red background, the TV-and-dock art and the video playing in the TV, and that `es_log.txt` has no errors mentioning `switch2`.
+
+Do not add a `switch2` → `switch` synonym. The synonym layout loads after the system's own, so it would overwrite the Switch 2 texts and add Switch 1's `sysbg-fix` mask.
 
 ## Conventions and gotchas
 
